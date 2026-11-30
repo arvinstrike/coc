@@ -1,0 +1,175 @@
+{
+  "warId": "#2RV22C9L9_20261130T073218.000Z",
+  "type": "regular",
+  "state": "preparation",
+  "result": null,
+  "teamSize": 20,
+  "attacksPerMember": 2,
+  "preparationStartTime": "20261130T073218.000Z",
+  "startTime": "20261201T063218.000Z",
+  "endTime": "20261202T063218.000Z",
+  "ourClanTag": "#2RV22C9L9",
+  "opponentClanTag": "#2GYJ0L8YR",
+  "members": [
+    {
+      "tag": "#2CRV0RUYQ",
+      "name": "Safiq",
+      "townhallLevel": 19,
+      "mapPosition": 6,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#UGJJ0PCU",
+      "name": "NINJA RAGNAROK",
+      "townhallLevel": 19,
+      "mapPosition": 10,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#9JLGPUJ22",
+      "name": "Capt. Cool",
+      "townhallLevel": 18,
+      "mapPosition": 17,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#PPCU8YYYY",
+      "name": "R\\Í/J\\Ú/",
+      "townhallLevel": 19,
+      "mapPosition": 11,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#PLJV9CGL",
+      "name": "matthew",
+      "townhallLevel": 19,
+      "mapPosition": 12,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#J0JJ9Q9V",
+      "name": "[EH] CRAXES",
+      "townhallLevel": 18,
+      "mapPosition": 20,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#GQVPVRC90",
+      "name": "dex",
+      "townhallLevel": 19,
+      "mapPosition": 8,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#C8QYYP22",
+      "name": "killer",
+      "townhallLevel": 19,
+      "mapPosition": 13,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#Y09UUGVGL",
+      "name": "abhishek is don",
+      "townhallLevel": 19,
+      "mapPosition": 4,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#9LPPLPC0Y",
+      "name": "⚡刀乇丂ㄒ尺口ㄚ乇尺⚡",
+      "townhallLevel": 18,
+      "mapPosition": 16,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#QRYV02R9",
+      "name": "Camper",
+      "townhallLevel": 19,
+      "mapPosition": 7,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#PRCGLJUPP",
+      "name": "LAW",
+      "townhallLevel": 19,
+      "mapPosition": 9,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#G0U9UQY0L",
+      "name": "WIN",
+      "townhallLevel": 19,
+      "mapPosition": 14,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#8QUCG8RYR",
+      "name": "vanya",
+      "townhallLevel": 19,
+      "mapPosition": 2,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#2U2JJ2UVC",
+      "name": "Arvin",
+      "townhallLevel": 18,
+      "mapPosition": 15,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#8Q0C2V9GR",
+      "name": "LeGEnDs AK07",
+      "townhallLevel": 18,
+      "mapPosition": 18,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#8YPL22UJJ",
+      "name": "AS × GOLDY⚡",
+      "townhallLevel": 19,
+      "mapPosition": 5,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#GRP9808RJ",
+      "name": "Ghost",
+      "townhallLevel": 19,
+      "mapPosition": 1,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#88LL09VGR",
+      "name": "Captain cool",
+      "townhallLevel": 19,
+      "mapPosition": 3,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#89GR82RPQ",
+      "name": "Meep",
+      "townhallLevel": 18,
+      "mapPosition": 19,
+      "attacks": [],
+      "defense": null
+    }
+  ]
+}
