@@ -29,7 +29,21 @@
       "name": "NINJA RAGNAROK",
       "townhallLevel": 19,
       "mapPosition": 12,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#UGJJ0PCU",
+          "defenderTag": "#R08JCVRG",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 26,
+          "duration": 149,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
         "attackerTag": "#QG2RCRQV9",
         "attackerTh": 19,
@@ -138,7 +152,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#QCV9YRJRU",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#QRYV02R9",
@@ -212,7 +231,21 @@
       "name": "xLr8_72",
       "townhallLevel": 19,
       "mapPosition": 3,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#8Y8QVVQCL",
+          "defenderTag": "#QCV9YRJRU",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 23,
+          "duration": 141,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
         "attackerTag": "#QUL90JR82",
         "attackerTh": 19,
@@ -240,7 +273,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#QYGLUCJPC",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#8Q0C2V9GR",
