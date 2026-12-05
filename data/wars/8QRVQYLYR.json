@@ -12,14 +12,6 @@
   "opponentClanTag": "#PJJC02JV",
   "members": [
     {
-      "tag": "#2CRV0RUYQ",
-      "name": "Safiq",
-      "townhallLevel": 19,
-      "mapPosition": 7,
-      "attacks": [],
-      "defense": null
-    },
-    {
       "tag": "#UGJJ0PCU",
       "name": "NINJA RAGNAROK",
       "townhallLevel": 19,
@@ -36,6 +28,14 @@
       "defense": null
     },
     {
+      "tag": "#8GRYV0QYJ",
+      "name": "Dr. Zac",
+      "townhallLevel": 18,
+      "mapPosition": 16,
+      "attacks": [],
+      "defense": null
+    },
+    {
       "tag": "#GQVPVRC90",
       "name": "dex",
       "townhallLevel": 19,
@@ -44,10 +44,10 @@
       "defense": null
     },
     {
-      "tag": "#C8QYYP22",
-      "name": "killer",
+      "tag": "#Y09UUGVGL",
+      "name": "abhishek is don",
       "townhallLevel": 19,
-      "mapPosition": 8,
+      "mapPosition": 5,
       "attacks": [],
       "defense": null
     },

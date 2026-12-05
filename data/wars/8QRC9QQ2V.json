@@ -84,7 +84,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#R08JCVRG",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#C8QYYP22",
@@ -140,7 +145,21 @@
       "name": "Camper",
       "townhallLevel": 19,
       "mapPosition": 9,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#QRYV02R9",
+          "defenderTag": "#QUL90JR82",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 19,
+          "duration": 86,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": true,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
         "attackerTag": "#G2889J8UJ",
         "attackerTh": 19,
@@ -228,7 +247,21 @@
       "name": "LeGEnDs AK07",
       "townhallLevel": 18,
       "mapPosition": 19,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#8Q0C2V9GR",
+          "defenderTag": "#G0R828GRJ",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 20,
+          "duration": 133,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": null
     },
     {
@@ -236,7 +269,21 @@
       "name": "AS × GOLDY⚡",
       "townhallLevel": 19,
       "mapPosition": 6,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#8YPL22UJJ",
+          "defenderTag": "#QG2RCRQV9",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 21,
+          "duration": 161,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": true,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
         "attackerTag": "#LGCJ80VRJ",
         "attackerTh": 19,
