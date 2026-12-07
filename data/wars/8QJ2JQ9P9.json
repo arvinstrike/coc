@@ -129,7 +129,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#PJP2PGGL0",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 95
+      }
     },
     {
       "tag": "#Y09UUGVGL",
@@ -195,7 +200,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#8RLLUVV8",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#PRCGLJUPP",
@@ -217,7 +227,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2P29RRP2Q",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 98
+      }
     },
     {
       "tag": "#8Y8QVVQCL",
@@ -237,7 +252,21 @@
       "name": "Arvin",
       "townhallLevel": 19,
       "mapPosition": 14,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#2U2JJ2UVC",
+          "defenderTag": "#80UUY00YV",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 20,
+          "duration": 115,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
         "attackerTag": "#LRCULLLPY",
         "attackerTh": 19,
@@ -264,7 +293,12 @@
       "townhallLevel": 19,
       "mapPosition": 1,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2YLJUG008",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 76
+      }
     },
     {
       "tag": "#88LL09VGR",
