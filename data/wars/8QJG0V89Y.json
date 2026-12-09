@@ -20,14 +20,6 @@
       "defense": null
     },
     {
-      "tag": "#8GRYV0QYJ",
-      "name": "Dr. Zac",
-      "townhallLevel": 18,
-      "mapPosition": 17,
-      "attacks": [],
-      "defense": null
-    },
-    {
       "tag": "#GQVPVRC90",
       "name": "dex",
       "townhallLevel": 19,
@@ -40,6 +32,14 @@
       "name": "killer",
       "townhallLevel": 19,
       "mapPosition": 10,
+      "attacks": [],
+      "defense": null
+    },
+    {
+      "tag": "#Y09UUGVGL",
+      "name": "abhishek is don",
+      "townhallLevel": 19,
+      "mapPosition": 5,
       "attacks": [],
       "defense": null
     },
