@@ -58,7 +58,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#CQ282JCR",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 84
+      }
     },
     {
       "tag": "#C8QYYP22",
@@ -80,7 +85,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#9PLCYU00R",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 80
+      }
     },
     {
       "tag": "#Y09UUGVGL",
@@ -129,7 +139,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2JPQCY28C",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#QRYV02R9",
@@ -205,7 +220,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#L28QCJPQ",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#8QUCG8RYR",
@@ -225,15 +245,48 @@
       "name": "xLr8_72",
       "townhallLevel": 19,
       "mapPosition": 3,
-      "attacks": [],
-      "defense": null
+      "attacks": [
+        {
+          "attackerTag": "#8Y8QVVQCL",
+          "defenderTag": "#280P0QQLY",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 21,
+          "duration": 138,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
+      "defense": {
+        "attackerTag": "#Y2U8YLRRP",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#2U2JJ2UVC",
       "name": "Arvin",
       "townhallLevel": 19,
       "mapPosition": 14,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#2U2JJ2UVC",
+          "defenderTag": "#9CQRVC0YQ",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 20,
+          "duration": 148,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": null
     },
     {
@@ -295,7 +348,21 @@
       "name": "Ghost",
       "townhallLevel": 19,
       "mapPosition": 1,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#GRP9808RJ",
+          "defenderTag": "#CQ282JCR",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 25,
+          "duration": 149,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
         "attackerTag": "#289RQJ8Y8",
         "attackerTh": 19,
@@ -323,7 +390,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2VJRY8Q0Y",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     }
   ],
   "season": "2026-12-02",
