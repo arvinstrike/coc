@@ -1,7 +1,7 @@
 {
   "warId": "#2RV22C9L9_20261214T191625.000Z",
   "type": "regular",
-  "state": "inWar",
+  "state": "warEnded",
   "result": null,
   "teamSize": 30,
   "attacksPerMember": 2,
@@ -16,7 +16,21 @@
       "name": "LAST AALAM",
       "townhallLevel": 18,
       "mapPosition": 24,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#L98CVCUGG",
+          "defenderTag": "#99QGRVV9V",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 78,
+          "duration": 171,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#LYPQ08LC",
         "attackerTh": 19,
@@ -29,7 +43,34 @@
       "name": "Anthocyanin.",
       "townhallLevel": 19,
       "mapPosition": 15,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#LLPQQLP2L",
+          "defenderTag": "#PURCVUJLR",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 74,
+          "duration": 98,
+          "attackerTh": 19,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#LLPQQLP2L",
+          "defenderTag": "#Y0YQJRVP",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 75,
+          "duration": 100,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#L0UY0JQLG",
         "attackerTh": 19,
@@ -82,7 +123,34 @@
       "name": "gunjit",
       "townhallLevel": 18,
       "mapPosition": 16,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#8YQ0YCUQ8",
+          "defenderTag": "#8RRPCR20Q",
+          "stars": 2,
+          "destructionPercentage": 73,
+          "order": 89,
+          "duration": 180,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#8YQ0YCUQ8",
+          "defenderTag": "#2228GRVCC",
+          "stars": 2,
+          "destructionPercentage": 81,
+          "order": 91,
+          "duration": 143,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#PURCVUJLR",
         "attackerTh": 18,
@@ -95,7 +163,34 @@
       "name": "Dismalsneeze11",
       "townhallLevel": 18,
       "mapPosition": 22,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#QJRGQUPUY",
+          "defenderTag": "#8RRPCR20Q",
+          "stars": 2,
+          "destructionPercentage": 60,
+          "order": 87,
+          "duration": 50,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#QJRGQUPUY",
+          "defenderTag": "#2228GRVCC",
+          "stars": 1,
+          "destructionPercentage": 52,
+          "order": 88,
+          "duration": 53,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#P8RPVRY9V",
         "attackerTh": 18,
@@ -121,7 +216,34 @@
       "name": "NINJA RAGNAROK",
       "townhallLevel": 19,
       "mapPosition": 13,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#UGJJ0PCU",
+          "defenderTag": "#P8RPVRY9V",
+          "stars": 1,
+          "destructionPercentage": 51,
+          "order": 90,
+          "duration": 28,
+          "attackerTh": 19,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#UGJJ0PCU",
+          "defenderTag": "#8PVULVUU",
+          "stars": 2,
+          "destructionPercentage": 50,
+          "order": 92,
+          "duration": 32,
+          "attackerTh": 19,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#80YPYCCCJ",
         "attackerTh": 19,
@@ -214,7 +336,34 @@
       "name": "[EH] CRAXES",
       "townhallLevel": 18,
       "mapPosition": 21,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#J0JJ9Q9V",
+          "defenderTag": "#G08CJQ8J",
+          "stars": 1,
+          "destructionPercentage": 8,
+          "order": 83,
+          "duration": 6,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#J0JJ9Q9V",
+          "defenderTag": "#P2VGUCQYL",
+          "stars": 1,
+          "destructionPercentage": 23,
+          "order": 84,
+          "duration": 12,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#8RRPCR20Q",
         "attackerTh": 19,
@@ -227,7 +376,34 @@
       "name": "dex",
       "townhallLevel": 19,
       "mapPosition": 9,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#GQVPVRC90",
+          "defenderTag": "#G08CJQ8J",
+          "stars": 1,
+          "destructionPercentage": 6,
+          "order": 79,
+          "duration": 10,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#GQVPVRC90",
+          "defenderTag": "#P2VGUCQYL",
+          "stars": 1,
+          "destructionPercentage": 26,
+          "order": 80,
+          "duration": 16,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#99QGRVV9V",
         "attackerTh": 19,
@@ -293,6 +469,19 @@
           "isMirror": false,
           "firstHit": true,
           "isCleanup": false
+        },
+        {
+          "attackerTag": "#Y09UUGVGL",
+          "defenderTag": "#8RRPCR20Q",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 95,
+          "duration": 116,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
         }
       ],
       "defense": {
@@ -427,7 +616,34 @@
       "name": "Mraz",
       "townhallLevel": 17,
       "mapPosition": 28,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#2JRCP0V8P",
+          "defenderTag": "#8RRPCR20Q",
+          "stars": 2,
+          "destructionPercentage": 53,
+          "order": 85,
+          "duration": 145,
+          "attackerTh": 17,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#2JRCP0V8P",
+          "defenderTag": "#2228GRVCC",
+          "stars": 2,
+          "destructionPercentage": 66,
+          "order": 86,
+          "duration": 96,
+          "attackerTh": 17,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#L0UY0JQLG",
         "attackerTh": 19,
@@ -560,7 +776,34 @@
       "name": "WIN",
       "townhallLevel": 19,
       "mapPosition": 14,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#G0U9UQY0L",
+          "defenderTag": "#G08CJQ8J",
+          "stars": 1,
+          "destructionPercentage": 21,
+          "order": 81,
+          "duration": 10,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#G0U9UQY0L",
+          "defenderTag": "#P2VGUCQYL",
+          "stars": 1,
+          "destructionPercentage": 27,
+          "order": 82,
+          "duration": 13,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#2R8CUC8LL",
         "attackerTh": 18,
@@ -573,7 +816,34 @@
       "name": "vanya",
       "townhallLevel": 19,
       "mapPosition": 2,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#8QUCG8RYR",
+          "defenderTag": "#99QGRVV9V",
+          "stars": 2,
+          "destructionPercentage": 90,
+          "order": 76,
+          "duration": 180,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        },
+        {
+          "attackerTag": "#8QUCG8RYR",
+          "defenderTag": "#P8RPVRY9V",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 77,
+          "duration": 142,
+          "attackerTh": 19,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#2GGRGLC0C",
         "attackerTh": 19,
@@ -652,6 +922,19 @@
           "isMirror": false,
           "firstHit": true,
           "isCleanup": false
+        },
+        {
+          "attackerTag": "#2CCRU9G8Q",
+          "defenderTag": "#8RRPCR20Q",
+          "stars": 2,
+          "destructionPercentage": 64,
+          "order": 96,
+          "duration": 139,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
         }
       ],
       "defense": {
@@ -786,7 +1069,34 @@
       "name": "❌philip❌",
       "townhallLevel": 19,
       "mapPosition": 12,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#PP2C29LCJ",
+          "defenderTag": "#8RUCJLCVL",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 97,
+          "duration": 110,
+          "attackerTh": 19,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#PP2C29LCJ",
+          "defenderTag": "#Y92J22L99",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 98,
+          "duration": 78,
+          "attackerTh": 19,
+          "defenderTh": 16,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#Q9LVLUVVC",
         "attackerTh": 19,
