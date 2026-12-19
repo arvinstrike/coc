@@ -245,7 +245,34 @@
       "name": "matthew",
       "townhallLevel": 19,
       "mapPosition": 9,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#PLJV9CGL",
+          "defenderTag": "#CG2J09J",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 68,
+          "duration": 79,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#PLJV9CGL",
+          "defenderTag": "#8VY0Q9GUJ",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 69,
+          "duration": 103,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": null
     },
     {
@@ -253,7 +280,34 @@
       "name": "[EH] CRAXES",
       "townhallLevel": 18,
       "mapPosition": 19,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#J0JJ9Q9V",
+          "defenderTag": "#CG2J09J",
+          "stars": 1,
+          "destructionPercentage": 10,
+          "order": 72,
+          "duration": 11,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#J0JJ9Q9V",
+          "defenderTag": "#8VY0Q9GUJ",
+          "stars": 1,
+          "destructionPercentage": 5,
+          "order": 73,
+          "duration": 24,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": null
     },
     {
@@ -417,7 +471,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#98J9RQQP",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 95
+      }
     },
     {
       "tag": "#PR9CYY2CR",
@@ -465,7 +524,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#98J9RQQP",
+        "attackerTh": 19,
+        "stars": 1,
+        "destructionPercentage": 74
+      }
     },
     {
       "tag": "#2JRCP0V8P",
@@ -632,7 +696,34 @@
       "name": "WIN",
       "townhallLevel": 19,
       "mapPosition": 11,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#G0U9UQY0L",
+          "defenderTag": "#CG2J09J",
+          "stars": 1,
+          "destructionPercentage": 7,
+          "order": 70,
+          "duration": 11,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#G0U9UQY0L",
+          "defenderTag": "#8VY0Q9GUJ",
+          "stars": 1,
+          "destructionPercentage": 7,
+          "order": 71,
+          "duration": 8,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#2VV0LGJ0",
         "attackerTh": 19,
