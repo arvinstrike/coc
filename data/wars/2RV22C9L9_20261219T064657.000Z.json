@@ -57,7 +57,12 @@
       "townhallLevel": 18,
       "mapPosition": 28,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2LVYCYCUJ",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#8YQ0YCUQ8",
@@ -678,10 +683,10 @@
       "mapPosition": 20,
       "attacks": [],
       "defense": {
-        "attackerTag": "#GYJVYV0PU",
+        "attackerTag": "#L2P0RQGV",
         "attackerTh": 18,
-        "stars": 1,
-        "destructionPercentage": 84
+        "stars": 3,
+        "destructionPercentage": 100
       }
     },
     {
@@ -704,7 +709,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2QR9L90YC",
+        "attackerTh": 18,
+        "stars": 2,
+        "destructionPercentage": 68
+      }
     },
     {
       "tag": "#8Q0C2V9GR",
@@ -792,7 +802,12 @@
       "townhallLevel": 18,
       "mapPosition": 26,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#L2P0RQGV",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#PP2C29LCJ",
