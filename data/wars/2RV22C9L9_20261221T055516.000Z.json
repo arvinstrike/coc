@@ -139,7 +139,34 @@
       "name": "matthew",
       "townhallLevel": 19,
       "mapPosition": 9,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#PLJV9CGL",
+          "defenderTag": "#20YCJJ0JQ",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 51,
+          "duration": 142,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#PLJV9CGL",
+          "defenderTag": "#PGQVPG80",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 52,
+          "duration": 145,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#8GUGV8GJ",
         "attackerTh": 19,
@@ -215,7 +242,12 @@
           "isCleanup": true
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#J2UVUG09",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#C8QYYP22",
@@ -250,7 +282,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#8Y2G9RJPY",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 79
+      }
     },
     {
       "tag": "#Y09UUGVGL",
@@ -285,7 +322,12 @@
           "isCleanup": true
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#LGP0CQLG",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#22Y9RQG2L",
@@ -443,7 +485,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#LGP0CQLG",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 70
+      }
     },
     {
       "tag": "#QJUVC0RPU",
@@ -500,7 +547,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#J2UVUG09",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#G0U9UQY0L",
@@ -535,7 +587,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#VP9RY8R2",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#8QUCG8RYR",
@@ -577,7 +634,34 @@
       "name": "Lake",
       "townhallLevel": 18,
       "mapPosition": 17,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#GLVLCPRYV",
+          "defenderTag": "#20YCJJ0JQ",
+          "stars": 2,
+          "destructionPercentage": 93,
+          "order": 46,
+          "duration": 180,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#GLVLCPRYV",
+          "defenderTag": "#8R09VLCQ0",
+          "stars": 2,
+          "destructionPercentage": 74,
+          "order": 47,
+          "duration": 139,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": null
     },
     {
@@ -613,7 +697,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#8Y2G9RJPY",
+        "attackerTh": 19,
+        "stars": 1,
+        "destructionPercentage": 90
+      }
     },
     {
       "tag": "#2CCRU9G8Q",
