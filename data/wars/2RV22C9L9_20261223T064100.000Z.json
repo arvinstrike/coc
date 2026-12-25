@@ -17,7 +17,12 @@
       "townhallLevel": 18,
       "mapPosition": 22,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#GVV2VL992",
+        "attackerTh": 17,
+        "stars": 2,
+        "destructionPercentage": 87
+      }
     },
     {
       "tag": "#LLPQQLP2L",
@@ -52,7 +57,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#YVJCP908P",
+        "attackerTh": 17,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#9Y2J2QUV",
@@ -99,7 +109,34 @@
       "name": "Dismalsneeze11",
       "townhallLevel": 18,
       "mapPosition": 21,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#QJRGQUPUY",
+          "defenderTag": "#P0U9YYC",
+          "stars": 1,
+          "destructionPercentage": 23,
+          "order": 66,
+          "duration": 21,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#QJRGQUPUY",
+          "defenderTag": "#2JQ0GV9YG",
+          "stars": 1,
+          "destructionPercentage": 10,
+          "order": 67,
+          "duration": 5,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": null
     },
     {
@@ -183,7 +220,12 @@
       "townhallLevel": 19,
       "mapPosition": 10,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#YVJCP908P",
+        "attackerTh": 17,
+        "stars": 2,
+        "destructionPercentage": 95
+      }
     },
     {
       "tag": "#J0JJ9Q9V",
@@ -373,7 +415,12 @@
           "isCleanup": true
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#22CLUQCGJ",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#9LPPLPC0Y",
@@ -448,7 +495,12 @@
           "isCleanup": true
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#GVV2VL992",
+        "attackerTh": 17,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#QRYV02R9",
@@ -484,10 +536,10 @@
         }
       ],
       "defense": {
-        "attackerTag": "#P0U9YYC",
+        "attackerTag": "#2JQ0GV9YG",
         "attackerTh": 19,
-        "stars": 1,
-        "destructionPercentage": 77
+        "stars": 3,
+        "destructionPercentage": 100
       }
     },
     {
