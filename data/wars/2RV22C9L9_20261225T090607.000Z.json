@@ -226,7 +226,34 @@
       "name": "killer",
       "townhallLevel": 19,
       "mapPosition": 7,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#C8QYYP22",
+          "defenderTag": "#2C28RRQY8",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 49,
+          "duration": 148,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#C8QYYP22",
+          "defenderTag": "#YUYGJ9YL",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 50,
+          "duration": 145,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": null
     },
     {
@@ -319,7 +346,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#PCJ298GUP",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 95
+      }
     },
     {
       "tag": "#QRYV02R9",
@@ -468,7 +500,12 @@
       "townhallLevel": 18,
       "mapPosition": 18,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#PCJ298GUP",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 65
+      }
     },
     {
       "tag": "#2U2JJ2UVC",
