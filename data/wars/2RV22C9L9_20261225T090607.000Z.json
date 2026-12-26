@@ -97,7 +97,12 @@
       "townhallLevel": 18,
       "mapPosition": 20,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#LPYP89RLG",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#UGJJ0PCU",
@@ -145,7 +150,12 @@
       "townhallLevel": 18,
       "mapPosition": 17,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#LPYP89RLG",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#PLJV9CGL",
@@ -180,7 +190,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#GY9V9JYYC",
+        "attackerTh": 19,
+        "stars": 1,
+        "destructionPercentage": 97
+      }
     },
     {
       "tag": "#J0JJ9Q9V",
@@ -219,7 +234,34 @@
       "name": "abhishek is don",
       "townhallLevel": 19,
       "mapPosition": 8,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#Y09UUGVGL",
+          "defenderTag": "#822RG9L8R",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 47,
+          "duration": 150,
+          "attackerTh": 19,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        },
+        {
+          "attackerTag": "#Y09UUGVGL",
+          "defenderTag": "#998CR0QUC",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 48,
+          "duration": 178,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": null
     },
     {
@@ -262,7 +304,21 @@
       "name": "Mraz",
       "townhallLevel": 17,
       "mapPosition": 24,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#2JRCP0V8P",
+          "defenderTag": "#Q8VVJR99Q",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 42,
+          "duration": 130,
+          "attackerTh": 17,
+          "defenderTh": 18,
+          "isMirror": false,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": null
     },
     {
@@ -338,7 +394,12 @@
           "isCleanup": false
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2YJ0RL09Y",
+        "attackerTh": 15,
+        "stars": 2,
+        "destructionPercentage": 66
+      }
     },
     {
       "tag": "#PRCGLJUPP",
@@ -346,7 +407,12 @@
       "townhallLevel": 19,
       "mapPosition": 6,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#82GPJPGL",
+        "attackerTh": 19,
+        "stars": 2,
+        "destructionPercentage": 95
+      }
     },
     {
       "tag": "#G0U9UQY0L",
@@ -438,10 +504,10 @@
         }
       ],
       "defense": {
-        "attackerTag": "#J9LL8PQY",
+        "attackerTag": "#8UY0P0CY8",
         "attackerTh": 19,
-        "stars": 2,
-        "destructionPercentage": 78
+        "stars": 3,
+        "destructionPercentage": 100
       }
     },
     {
@@ -449,12 +515,26 @@
       "name": "LIGHT",
       "townhallLevel": 18,
       "mapPosition": 23,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#2CCRU9G8Q",
+          "defenderTag": "#GLCJLC9PL",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 40,
+          "duration": 129,
+          "attackerTh": 18,
+          "defenderTh": 18,
+          "isMirror": true,
+          "firstHit": true,
+          "isCleanup": false
+        }
+      ],
       "defense": {
-        "attackerTag": "#GLCJLC9PL",
-        "attackerTh": 18,
-        "stars": 2,
-        "destructionPercentage": 98
+        "attackerTag": "#998CR0QUC",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
       }
     },
     {
@@ -543,7 +623,12 @@
       "townhallLevel": 19,
       "mapPosition": 5,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#9RR0U00CQ",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#89GR82RPQ",
