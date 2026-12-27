@@ -96,7 +96,34 @@
       "name": "Dismalsneeze11",
       "townhallLevel": 18,
       "mapPosition": 20,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#QJRGQUPUY",
+          "defenderTag": "#2C28RRQY8",
+          "stars": 1,
+          "destructionPercentage": 6,
+          "order": 53,
+          "duration": 13,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#QJRGQUPUY",
+          "defenderTag": "#YUYGJ9YL",
+          "stars": 1,
+          "destructionPercentage": 23,
+          "order": 54,
+          "duration": 21,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#LPYP89RLG",
         "attackerTh": 18,
@@ -203,7 +230,12 @@
       "townhallLevel": 18,
       "mapPosition": 19,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#822RG9L8R",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#GQVPVRC90",
@@ -219,7 +251,12 @@
       "townhallLevel": 18,
       "mapPosition": 22,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#8RC8JY8QP",
+        "attackerTh": 17,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#C8QYYP22",
@@ -254,7 +291,12 @@
           "isCleanup": true
         }
       ],
-      "defense": null
+      "defense": {
+        "attackerTag": "#GY9V9JYYC",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#Y09UUGVGL",
@@ -347,10 +389,10 @@
         }
       ],
       "defense": {
-        "attackerTag": "#PCJ298GUP",
-        "attackerTh": 19,
-        "stars": 2,
-        "destructionPercentage": 95
+        "attackerTag": "#GLCJLC9PL",
+        "attackerTh": 18,
+        "stars": 3,
+        "destructionPercentage": 100
       }
     },
     {
@@ -452,7 +494,12 @@
       "townhallLevel": 19,
       "mapPosition": 13,
       "attacks": [],
-      "defense": null
+      "defense": {
+        "attackerTag": "#2VVLJU22L",
+        "attackerTh": 19,
+        "stars": 3,
+        "destructionPercentage": 100
+      }
     },
     {
       "tag": "#8QUCG8RYR",
@@ -608,10 +655,10 @@
         }
       ],
       "defense": {
-        "attackerTag": "#YGL9VUPJP",
+        "attackerTag": "#822RG9L8R",
         "attackerTh": 18,
-        "stars": 1,
-        "destructionPercentage": 95
+        "stars": 3,
+        "destructionPercentage": 100
       }
     },
     {
@@ -672,12 +719,39 @@
       "name": "Meep",
       "townhallLevel": 19,
       "mapPosition": 15,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#89GR82RPQ",
+          "defenderTag": "#2C28RRQY8",
+          "stars": 1,
+          "destructionPercentage": 24,
+          "order": 55,
+          "duration": 34,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#89GR82RPQ",
+          "defenderTag": "#YUYGJ9YL",
+          "stars": 1,
+          "destructionPercentage": 42,
+          "order": 56,
+          "duration": 55,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
-        "attackerTag": "#YGL9VUPJP",
-        "attackerTh": 18,
-        "stars": 1,
-        "destructionPercentage": 90
+        "attackerTag": "#8RC8JY8QP",
+        "attackerTh": 17,
+        "stars": 2,
+        "destructionPercentage": 91
       }
     }
   ]
