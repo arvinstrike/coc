@@ -309,7 +309,34 @@
       "name": "Krrish",
       "townhallLevel": 18,
       "mapPosition": 22,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#G8G2C8RPR",
+          "defenderTag": "#9CJUQ8UC",
+          "stars": 2,
+          "destructionPercentage": 81,
+          "order": 75,
+          "duration": 169,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#G8G2C8RPR",
+          "defenderTag": "#R099QL9P",
+          "stars": 2,
+          "destructionPercentage": 73,
+          "order": 78,
+          "duration": 154,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#298G9LJ2R",
         "attackerTh": 19,
@@ -642,7 +669,34 @@
       "name": "Lake",
       "townhallLevel": 18,
       "mapPosition": 18,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#GLVLCPRYV",
+          "defenderTag": "#9CJUQ8UC",
+          "stars": 2,
+          "destructionPercentage": 97,
+          "order": 79,
+          "duration": 180,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#GLVLCPRYV",
+          "defenderTag": "#PJQPP8V8",
+          "stars": 2,
+          "destructionPercentage": 82,
+          "order": 81,
+          "duration": 155,
+          "attackerTh": 18,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#C8G82LVP",
         "attackerTh": 18,
@@ -655,7 +709,34 @@
       "name": "Arvin",
       "townhallLevel": 19,
       "mapPosition": 12,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#2U2JJ2UVC",
+          "defenderTag": "#PJQPP8V8",
+          "stars": 1,
+          "destructionPercentage": 98,
+          "order": 76,
+          "duration": 180,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#2U2JJ2UVC",
+          "defenderTag": "#9CJUQ8UC",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 77,
+          "duration": 113,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#P298VCPY",
         "attackerTh": 19,
@@ -735,7 +816,21 @@
       "name": "Ghost",
       "townhallLevel": 19,
       "mapPosition": 1,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#GRP9808RJ",
+          "defenderTag": "#9CJUQ8UC",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 83,
+          "duration": 121,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": true,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#9CJUQ8UC",
         "attackerTh": 19,
@@ -748,7 +843,34 @@
       "name": "Captain cool",
       "townhallLevel": 19,
       "mapPosition": 5,
-      "attacks": [],
+      "attacks": [
+        {
+          "attackerTag": "#88LL09VGR",
+          "defenderTag": "#298G9LJ2R",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 73,
+          "duration": 115,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        },
+        {
+          "attackerTag": "#88LL09VGR",
+          "defenderTag": "#9CJUQ8UC",
+          "stars": 3,
+          "destructionPercentage": 100,
+          "order": 74,
+          "duration": 94,
+          "attackerTh": 19,
+          "defenderTh": 19,
+          "isMirror": false,
+          "firstHit": false,
+          "isCleanup": true
+        }
+      ],
       "defense": {
         "attackerTag": "#R099QL9P",
         "attackerTh": 19,
